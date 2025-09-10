@@ -1,0 +1,7 @@
+As you can see, I've already created a basic nextjs application. In the "app/page.tsx" file, I want you to create the following elements for me :
+
+1. A list of 500 foods, for each food (for example: potato, onion, rice) we'll have all the nutritional information for that food per 100 grams.
+2. The users will have a search field where he can type in a food, the food will appear and the user will be able to validate the food.
+3. Once the food has been validated, a text likw "Food selected: onion" will appear. If no food has been selected, add teh text: "You must searcg for food using teh search bar above".
+4. If the user has validated a food, he must then indicate teh weight of this food, for example 84grams, using an input field.
+5. Then, depending on the food and the grammage, display all the nutritional information on this food (calories, proteins, carbohydrates, lipids, viatmins, minerals, etc.)
